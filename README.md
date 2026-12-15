@@ -2,7 +2,7 @@
 
 **Product designer and engineer. I turn how a business really works into software people keep using.**
 
-Ten years of B2B product work in Japan, with product design and frontend engineering in one head, and now LLM features with a person at every decision that matters. I'm based in Brisbane, completing a Master of IT at QUT in December 2026, and I work in Chinese, English, Japanese and Korean.
+Ten years of B2B product work in Japan, with product design and frontend engineering in one head, and now LLM features with a person at every decision that matters. I'm based in Brisbane, I completed a Master of IT at QUT in December 2026, and I work in Chinese, English, Japanese and Korean.
 
 ### What I'm building now
 
