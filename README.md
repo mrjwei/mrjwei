@@ -2,11 +2,10 @@
 
 **Product designer and engineer. I turn how a business really works into software people keep using.**
 
-Ten years of B2B product work in Japan, with product design and frontend engineering in one head, and now LLM features with a person at every decision that matters. I'm based in Brisbane, I completed a Master of IT at QUT in December 2026, and I work in Chinese, English, Japanese and Korean.
+Ten years of B2B product work in Japan, with product design and frontend engineering in one head, and now LLM features with a person at every decision that matters. I completed a Master of IT at QUT in Brisbane in December 2026, I'm back in Tokyo from January 2027, and I work in Chinese, English, Japanese and Korean.
 
 ### What I'm building now
 
-- **[agent-loop](https://github.com/mrjwei/agent-loop)**: an autonomous issue-to-PR loop on headless Claude Code. A read-only triage agent syncs issues with the plan, work agents build in parallel worktrees, an independent review checks each acceptance criterion, and the loop merges low-risk PRs judged from the diff. I merge the high-risk ones and answer blocked issues. Now: hardening the review step as autonomy goes up, and closing the outer loop from an empty directory to plan, issues, PRs, merges and re-planning.
 - **AI-drafted compliance records** (DEN, pilot moving onto AWS): deterministic checks in code, LLM self-assessment and mandatory human sign-off, so nothing is issued that a person hasn't confirmed.
 - **[yuho-rag](https://github.com/mrjwei/yuho-rag)** (early): a RAG service over Japanese securities filings (有価証券報告書) from the EDINET API. Spec and first filings are in; retrieval and an eval suite in CI come next.
 - **Design in Git**: design-system work moved into a repository, so tokens, components and decisions sit under version control and review. Start with [I Was Reinventing Git in Figma](https://jessewei.net/posts/design-in-git/i-was-reinventing-git-in-figma).
